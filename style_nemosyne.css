@@ -1322,3 +1322,24 @@ body {
     max-width: 1400px;
     margin: 0 auto;
 }
+
+/* CORRECTION AFFICHAGE CARTES PILOTES */
+
+.pilotes-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, 220px) !important;
+    justify-content: start !important;
+    gap: 25px !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.pilote-card {
+    width: 220px !important;
+    max-width: 220px !important;
+}
+
+.pilote-image {
+    height: 280px !important;
+}
