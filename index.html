@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEMOSYNE — The Archive of Knowledge</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style_nemosyne.css">
+</head>
+
+<body>
+
+    <!-- BANDEAU DE NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-title">NEMOSYNE</span>
+            <span class="logo-subtitle">THE ARCHIVE OF KNOWLEDGE</span>
+        </a>
+
+       
+
+<nav class="nav-links">
+
+    <a href="index.html">Accueil</a>
+
+    <details class="explore-menu">
+
+        <summary>
+            Explorer
+            <span class="menu-arrow">⌄</span>
+        </summary>
+
+        <div class="mega-menu">
+
+            <div class="mega-menu-column">
+
+                <h3>Sport automobile</h3>
+
+                <a href="pilotes.html">Pilotes</a>
+                <a href="ecuries.html">Écuries</a>
+                <a href="circuits.html">Circuits</a>
+                <a href="grands-prix.html">Grands Prix</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Jeux vidéo</h3>
+
+                <a href="jeux.html">Jeux</a>
+                <a href="studios.html">Studios</a>
+                <a href="personnages.html">Personnages</a>
+                <a href="univers.html">Univers</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Créateurs</h3>
+
+                <a href="youtubeurs.html">YouTubeurs</a>
+                <a href="streamers.html">Streamers</a>
+                <a href="videastes.html">Vidéastes</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Musique</h3>
+
+                <a href="artistes.html">Artistes</a>
+                <a href="albums.html">Albums</a>
+                <a href="festivals.html">Festivals</a>
+                <a href="genres.html">Genres musicaux</a>
+
+            </div>
+
+        </div>
+
+    </details>
+
+</nav>
+
+
+
+    </header>
+
+
+    <main>
+
+        <!-- SECTION MNÉMOSYNE -->
+        <section class="mnemosyne-hero">
+
+            <div class="mnemosyne-text">
+
+                <p class="eyebrow">L'ORIGINE DU NOM</p>
+
+                <h2>Mnémosyne</h2>
+
+                <p class="greek-name">
+                    Μνημοσύνη — Titanide de la mémoire
+                </p>
+
+                <p>
+                    Fille de Gaïa, déesse de la Terre, et d'Ouranos,
+                    dieu du Ciel, Mnémosyne est une Titanide de la
+                    mythologie grecque qui personnifie la mémoire.
+                </p>
+
+                <p>
+                    Elle s'unit à Zeus et donna naissance aux neuf Muses,
+                    divinités inspirant les arts, la poésie, la musique
+                    et les savoirs.
+                </p>
+
+                <p class="hero-quote">
+                    La mémoire est le commencement du savoir.
+                </p>
+
+            </div>
+
+        </section>
+
+		<div class="separator reveal">
+			<span></span>
+		</div>	
+		
+        <!-- INTRODUCTION DE NEMOSYNE -->
+        <section id="archive" class="archive-intro reveal">
+
+            <p class="eyebrow">LA MÉMOIRE DU MONDE</p>
+
+            <h2>Tout mérite d'être connu.</h2>
+
+            <p>
+                Des pilotes aux créateurs, des jeux aux circuits,
+                NEMOSYNE rassemble les histoires et les univers
+                qui méritent de rester dans les mémoires.
+            </p>
+
+        </section>
+
+		<div class="separator reveal">
+			<span></span>
+		</div>
+		
+        <!-- DEUXIÈME SECTION MNÉMOSYNE -->
+        <section class="mnemosyne reveal">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">L'ORIGINE DU NOM</p>
+
+                <h2>Mnémosyne</h2>
+
+                <p class="greek-name">
+                    Μνημοσύνη
+                </p>
+
+                <div class="separator"></div>
+
+                <p class="hero-description">
+                    Titanide de la mémoire, mère des neuf Muses,
+                    gardienne symbolique des récits et des connaissances.
+                </p>
+
+                <p class="hero-quote">
+                    « La mémoire est le commencement du savoir. »
+                </p>
+
+                <a href="#archive" class="discover-button">
+                    DÉCOUVRIR NEMOSYNE
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ANIMATION AU DÉFILEMENT -->
+    
+	<script>
+		const elements = document.querySelectorAll(".reveal");
+
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach((entry) => {
+
+				if (entry.isIntersecting) {
+					entry.target.classList.add("visible");
+				} else {
+					entry.target.classList.remove("visible");
+				}
+
+			});
+		}, {
+			threshold: 0.15
+		});
+
+		elements.forEach((element) => {
+			observer.observe(element);
+		});
+
+	</script>
+	
+</body>
+</html>

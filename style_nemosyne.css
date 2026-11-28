@@ -1,0 +1,1310 @@
+h1 {
+    font-family: cinzel ;
+    color: #E8D8B5 ;
+}
+
+.navbar {
+  width: 100%;
+  height: 75px;
+
+  background-color: #111318;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 50px;
+  box-sizing: border-box;
+
+  border-bottom: 1px solid #2A2A2A;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+
+  color: #F2F0E8;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #E8D8B5;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo-title {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #E8D8B5;
+}
+
+.logo-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #B5A68B;
+    margin-top: 6px;
+}
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    background-image: url("Mnémosyne.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.mnemosyne-hero {
+    position: relative;
+    min-height: calc(100vh - 75px);
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 70px 8%;
+    box-sizing: border-box;
+}
+
+.mnemosyne-text {
+    position: relative;
+    z-index: 1;
+
+    max-width: 650px;
+
+    animation: mnemosyneAppear 1.2s ease-out;
+}
+
+.mnemosyne-hero .eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 4px;
+
+    color: #B5A68B;
+
+    margin-bottom: 25px;
+}
+
+
+.mnemosyne-hero h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 64px;
+    font-weight: 400;
+
+    letter-spacing: 2px;
+    color: #E8D8B5;
+
+    margin: 0 0 15px;
+}
+
+.mnemosyne-hero .greek-name {
+    font-family: 'Cinzel', serif;
+    font-size: 16px;
+
+    color: #B5A68B;
+
+    margin-bottom: 35px;
+}
+
+.mnemosyne-hero p:not(.eyebrow):not(.greek-name):not(.hero-quote) {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    line-height: 1.9;
+    color: #D0D0D0;
+
+    margin-bottom: 20px;
+}
+
+.mnemosyne-hero .hero-quote {
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    font-style: italic;
+
+    color: #B5A68B;
+
+    margin-top: 35px;
+}
+
+.mnemosyne {
+    min-height: 650px;
+    background: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+
+    animation: mnemosyneAppear 1.2s ease-out;
+}
+
+.eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #B5A68B;
+}
+
+.mnemosyne h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 72px;
+    font-weight: 400;
+    color: #E8D8B5;
+    margin-top: 25px;
+}
+
+.greek-name {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    color: #B5A68B;
+    margin-top: 15px;
+}
+
+.separator {
+    width: 70px;
+    height: 1px;
+    background: #B5A68B;
+    margin: 35px auto;
+}
+
+.hero-description {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #D0D0D0;
+}
+
+.hero-quote {
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #B5A68B;
+    margin-top: 30px;
+}
+
+.discover-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 45px;
+    padding: 15px 25px;
+
+    border: 1px solid #B5A68B;
+    color: #E8D8B5;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.discover-button:hover {
+    background: #E8D8B5;
+    color: #111318;
+}
+
+.archive-intro {
+    text-align: center;
+    padding: 100px 20px;
+    background: transparent;
+}
+
+.archive-intro h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #E8D8B5;
+    margin: 25px 0;
+}
+
+.archive-intro p:last-child {
+    max-width: 650px;
+    margin: auto;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.8;
+    color: #B5B5B5;
+}
+
+@keyframes mnemosyneAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+	
+
+    .mnemosyne-hero {
+        padding: 50px 25px;
+        background-position: 65% center;
+    }
+
+    .mnemosyne-hero .greek-name {
+        font-size: 13px;
+    }
+
+    .mnemosyne-hero p:not(.eyebrow):not(.greek-name):not(.hero-quote) {
+        font-size: 14px;
+    }
+}
+
+.mnemosyne-image {
+    animation: apparitionMnemosyne 2s ease-out both;
+}
+
+@keyframes apparitionMnemosyne {
+    from {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.hero-content {
+    animation: texteRemonte 1.2s ease-out both;
+}
+
+@keyframes texteRemonte {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Trait doré sous les liens */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 100%;
+    height: 1px;
+
+    background-color: #c9a45c;
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: transform 0.3s ease;
+}
+
+/* Animation au survol */
+.nav-links a:hover::after {
+    transform: scaleX(1);
+}
+
+/* Texte légèrement doré au survol */
+.nav-links a:hover {
+    color: #c9a45c;
+}
+
+/* État initial : éléments invisibles */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+/* État visible */
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* SÉPARATEUR DORÉ NEMOSYNE */
+
+.separator {
+    position: relative;
+
+    width: 92%;
+    height: 24px;
+
+    margin: 60px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+}
+
+/* Lignes dorées */
+.separator::before,
+.separator::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width: calc(50% - 18px);
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        rgba(201, 164, 92, 0.6),
+		rgba(228, 196, 119, 0.6)
+    );
+
+    transform: scaleX(0);
+    transition: transform 1.2s ease;
+}
+
+/* Ligne gauche */
+.separator::before {
+    left: 0;
+    transform-origin: right center;
+}
+
+/* Ligne droite */
+.separator::after {
+    right: 0;
+    transform-origin: left center;
+
+    background: linear-gradient(
+        to left,
+        rgba(201, 164, 92, 0.6),
+		rgba(228, 196, 119, 0.6)
+    );
+}
+
+/* Losange central */
+.separator span {
+    width: 9px;
+    height: 9px;
+
+    background: #111318;
+    border: 2px solid #c9a45c;
+
+    transform: rotate(45deg) scale(0);
+    transition: transform 0.5s ease;
+}
+
+/* Petits points */
+.separator span::before,
+.separator span::after {
+    content: "";
+
+    position: absolute;
+    top: 2px;
+
+    width: 3px;
+    height: 3px;
+
+    background: #c9a45c;
+    border-radius: 50%;
+}
+
+.separator span::before {
+    left: -9px;
+}
+
+.separator span::after {
+    right: -9px;
+}
+
+/* Déploiement */
+.separator.visible::before,
+.separator.visible::after {
+    transform: scaleX(1);
+}
+
+.separator.visible span {
+    transform: rotate(45deg) scale(1);
+}
+
+/* LUEUR DORÉE AU SURVOL DU BOUTON */
+
+.discover-button {
+    background-color: transparent !important;
+
+    transition:
+        color 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* Effet au passage de la souris */
+.discover-button:hover {
+    background-color: transparent !important;
+
+    color: #e4c477;
+    border-color: #c9a45c;
+
+    box-shadow:
+        0 0 8px rgba(201, 164, 92, 0.20),
+        0 0 20px rgba(201, 164, 92, 0.10);
+}
+
+/* =========================================
+   FICHE PILOTE — CHARLES LECLERC
+========================================= */
+
+.driver-hero {
+    min-height: 85vh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17, 19, 24, 0.95),
+            rgba(17, 19, 24, 0.45)
+        ),
+        #111318;
+
+    overflow: hidden;
+}
+
+.driver-hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 700px;
+}
+
+.driver-label,
+.section-label {
+    color: #c9a45c;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+
+    letter-spacing: 3px;
+}
+
+.driver-hero h1 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(55px, 9vw, 125px);
+    line-height: 1.05;
+
+    color: #f2f0e8;
+
+    margin: 25px 0;
+}
+
+.driver-subtitle {
+    font-family: "Cinzel", serif;
+
+    font-size: 22px;
+
+    color: #e4c477;
+}
+
+.driver-number {
+    position: absolute;
+
+    right: -250px;
+    top: -100px;
+
+    font-family: "Cinzel", serif;
+    font-size: 500px;
+
+    color: rgba(201, 164, 92, 0.04);
+
+    pointer-events: none;
+}
+
+.driver-hero .discover-button {
+    display: inline-block;
+
+    margin-top: 30px;
+    padding: 14px 28px;
+
+    color: #f2f0e8;
+
+    border: 1px solid rgba(201, 164, 92, 0.5);
+
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+
+    background: transparent;
+
+    transition:
+        color 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.driver-hero .discover-button:hover {
+    color: #e4c477;
+
+    border-color: #c9a45c;
+
+    box-shadow:
+        0 0 8px rgba(201, 164, 92, 0.20),
+        0 0 20px rgba(201, 164, 92, 0.10);
+}
+
+
+/* SECTIONS */
+
+.driver-section {
+    padding: 120px 10%;
+
+    background: #111318;
+    color: #f2f0e8;
+}
+
+.driver-section h2 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(30px, 4vw, 55px);
+    font-weight: 400;
+
+    margin: 20px 0 60px;
+}
+
+
+/* INTRODUCTION */
+
+.driver-intro {
+    display: grid;
+
+    grid-template-columns: 1.2fr 0.8fr;
+
+    gap: 80px;
+    align-items: start;
+}
+
+.driver-intro-text {
+    max-width: 650px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 2;
+
+    color: #bdbdbd;
+}
+
+
+/* FICHE IDENTITE */
+
+.driver-info-card {
+    border: 1px solid rgba(201, 164, 92, 0.25);
+
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.driver-info-card h3 {
+    font-family: "Cinzel", serif;
+
+    color: #e4c477;
+
+    font-size: 18px;
+    font-weight: 400;
+
+    margin-bottom: 30px;
+}
+
+.driver-info-row {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+}
+
+.driver-info-row span:first-child {
+    color: #888;
+}
+
+.driver-info-row span:last-child {
+    color: #f2f0e8;
+    text-align: right;
+}
+
+
+/* PARCOURS */
+
+.driver-career {
+    background: #0c0d10;
+}
+
+.career-timeline {
+    max-width: 900px;
+}
+
+.career-item {
+    display: grid;
+
+    grid-template-columns: 120px 1fr;
+
+    gap: 40px;
+
+    padding: 35px 0;
+
+    border-bottom: 1px solid rgba(201, 164, 92, 0.15);
+}
+
+.career-year {
+    font-family: "Cinzel", serif;
+
+    font-size: 28px;
+
+    color: #c9a45c;
+}
+
+.career-item h3 {
+    font-family: "Cinzel", serif;
+
+    font-size: 20px;
+    font-weight: 400;
+
+    margin: 0 0 15px;
+}
+
+.career-item p {
+    font-family: "Inter", sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #999;
+
+    max-width: 600px;
+}
+
+
+/* FOOTER */
+
+.driver-footer {
+    padding: 60px 10%;
+
+    text-align: center;
+
+    background: #08090b;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.driver-footer p {
+    font-family: "Cinzel", serif;
+
+    color: #e4c477;
+    letter-spacing: 5px;
+}
+
+.driver-footer span {
+    font-family: "Inter", sans-serif;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    color: #777;
+}
+
+.driver-footer a {
+    margin-top: 20px;
+
+    color: #aaa;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .driver-intro {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .driver-section {
+        padding: 80px 7%;
+    }
+
+    .driver-number {
+        font-size: 300px;
+        right: -150px;
+    }
+
+    .career-item {
+        grid-template-columns: 80px 1fr;
+        gap: 20px;
+    }
+
+    .career-year {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .driver-hero {
+        padding: 0 7%;
+    }
+
+    .driver-hero h1 {
+        font-size: 55px;
+    }
+
+    .driver-number {
+        font-size: 220px;
+        right: -100px;
+    }
+
+}
+
+/* =========================================
+   HERO CHARLES LECLERC
+========================================= */
+
+.driver-hero {
+    position: relative;
+
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background: #101115;
+
+    overflow: hidden;
+}
+
+
+/* PHOTO */
+
+.driver-hero-image {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 65%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 30%;
+
+    z-index: 0;
+}
+
+
+/* DEGRADE NOIR */
+
+.driver-hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            #101115 0%,
+            rgba(16, 17, 21, 0.95) 25%,
+            rgba(16, 17, 21, 0.65) 50%,
+            rgba(16, 17, 21, 0.05) 100%
+        );
+}
+
+
+/* CONTENU */
+
+.driver-hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 700px;
+}
+
+
+/* NUMERO EN ARRIERE-PLAN */
+
+.driver-number {
+    position: absolute;
+
+    top: -150px;
+    left: 350px;
+
+    font-family: "Cinzel", serif;
+    font-size: 500px;
+
+    color: rgba(201, 164, 92, 0.05);
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .driver-hero {
+        min-height: 75vh;
+    }
+
+    .driver-hero-image {
+        width: 100%;
+
+        object-position: center 25%;
+    }
+
+    .driver-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(16, 17, 21, 0.95),
+                rgba(16, 17, 21, 0.45)
+            ),
+            linear-gradient(
+                0deg,
+                #101115 0%,
+                transparent 60%
+            );
+    }
+
+    .driver-number {
+        font-size: 250px;
+        left: 100px;
+        top: -50px;
+    }
+
+}
+
+/* =========================================
+   GALERIE CHARLES LECLERC
+========================================= */
+
+.driver-moments {
+    background: #111318;
+}
+
+.driver-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+.driver-photo-card {
+    position: relative;
+
+    height: 450px;
+
+    overflow: hidden;
+
+    background: #08090b;
+
+    border: 1px solid rgba(201, 164, 92, 0.15);
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.driver-photo-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(201, 164, 92, 0.5);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.driver-photo-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.driver-photo-card:hover img {
+    transform: scale(1.05);
+}
+
+.driver-photo-caption {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            0deg,
+            rgba(8, 9, 11, 0.95),
+            transparent
+        );
+}
+
+.driver-photo-caption span {
+    font-family: "Inter", sans-serif;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    color: #c9a45c;
+}
+
+.driver-photo-caption h3 {
+    font-family: "Cinzel", serif;
+
+    font-size: 25px;
+    font-weight: 400;
+
+    color: #f2f0e8;
+
+    margin-top: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .driver-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .driver-photo-card {
+        height: 350px;
+    }
+
+}
+
+/* =========================================
+   MENU EXPLORER — NEMOSYNE
+   MENU CORRIGÉ + NAVBAR RESTAURÉE
+========================================= */
+
+/* BARRE DE NAVIGATION */
+.navbar {
+    width: 100%;
+    height: 75px;
+    background-color: #111318;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #2A2A2A;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    isolation: isolate;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links > a {
+    position: relative;
+    color: #F2F0E8;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.nav-links > a:hover { color: #e4c477; }
+
+/* BOUTON EXPLORER */
+.explore-menu { position: static; }
+.explore-menu summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d8d6cf;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    list-style: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.explore-menu summary:hover { color: #e4c477; }
+.explore-menu summary::-webkit-details-marker { display: none; }
+.explore-menu summary::marker { content: ""; }
+.menu-arrow {
+    display: inline-block;
+    color: #c9a45c;
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+.explore-menu[open] .menu-arrow { transform: rotate(180deg); }
+
+/* MEGA MENU — PLEINE LARGEUR, SOUS LA NAVBAR */
+.mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    box-sizing: border-box;
+    max-height: calc(100vh - 75px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px;
+    padding: 45px clamp(25px, 7vw, 100px);
+    background: rgba(12, 13, 16, 0.97);
+    border-top: 1px solid rgba(201, 164, 92, 0.2);
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    z-index: 1001;
+    animation: menuAppear 0.3s ease both;
+}
+.mega-menu-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+.mega-menu-column h3 {
+    font-family: "Cinzel", serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #e4c477;
+    margin: 0 0 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+}
+.mega-menu-column a {
+    position: relative;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    color: #999;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.mega-menu-column a::after { display: none; }
+.mega-menu-column a:hover {
+    color: #e4c477;
+    transform: translateX(5px);
+}
+@keyframes menuAppear {
+    from { opacity: 0; transform: translate(-50%, 12px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (max-width: 1000px) {
+    .mega-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+        padding: 35px 50px;
+    }
+}
+@media (max-width: 600px) {
+    .navbar { padding: 0 20px; }
+    .nav-links { gap: 18px; }
+    .mega-menu {
+        width: 100vw;
+        max-height: calc(100vh - 75px);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        padding: 30px 25px;
+    }
+    .mega-menu-column h3 { font-size: 13px; }
+    .mega-menu-column a { font-size: 11px; }
+}
+@media (max-width: 380px) {
+    .mega-menu {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px 20px;
+    }
+}
+
+/* COULEURS DE BASE */
+body {
+    background-color: #111318;
+    color: #F2F0E8;
+}
+
+.pilotes-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(220px, 1fr)
+    );
+
+    gap: 25px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.pilote-name {
+    font-family: 'Cinzel', serif;
+    font-size: 21px;
+    font-weight: 400;
+
+    color: #f0e5cc;
+    line-height: 1.3;
+}
+
+/* =====================================
+   CORRECTION — CARTES PILOTES COMPACTES
+===================================== */
+
+.pilotes-section {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
+/* Grille des cartes */
+
+.pilotes-grid {
+    display: grid !important;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        220px
+    ) !important;
+
+    justify-content: start !important;
+    gap: 25px !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Taille de chaque carte */
+
+.pilote-card {
+    width: 220px !important;
+    max-width: 220px !important;
+}
+
+/* Taille de la photo */
+
+.pilote-image {
+    height: 280px !important;
+}
+
+/* Texte */
+
+.pilote-name {
+    font-size: 21px !important;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 500px) {
+
+    .pilotes-grid {
+        grid-template-columns: repeat(
+            auto-fill,
+            220px
+        ) !important;
+
+        justify-content: center !important;
+    }
+
+}

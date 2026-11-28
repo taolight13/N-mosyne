@@ -1,0 +1,521 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pilotes | Némosyne</title>
+
+    <link rel="stylesheet" href="style_nemosyne.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* =====================================
+           PAGE PILOTES — NÉMOSYNE
+        ===================================== */
+
+        body {
+            background: #0b0c0e;
+            color: #e8e8e8;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .pilotes-hero {
+            position: relative;
+            padding: 100px 8% 65px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .pilotes-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+
+            width: 700px;
+            height: 350px;
+
+            background: radial-gradient(
+                ellipse,
+                rgba(190, 155, 90, 0.10),
+                transparent 70%
+            );
+
+            pointer-events: none;
+        }
+
+        .pilotes-subtitle {
+            position: relative;
+            color: #b69a62;
+            font-family: 'Cinzel', serif;
+            font-size: 13px;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .pilotes-hero h1 {
+            position: relative;
+
+            font-family: 'Cinzel', serif;
+            font-size: clamp(42px, 6vw, 82px);
+            font-weight: 400;
+            letter-spacing: 8px;
+
+            margin: 0;
+            color: #e8d5a5;
+        }
+
+        .pilotes-description {
+            position: relative;
+
+            max-width: 650px;
+            margin: 25px auto 0;
+
+            color: #888;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .pilotes-line {
+            width: 100px;
+            height: 1px;
+
+            margin: 35px auto 0;
+
+            background: linear-gradient(
+                to right,
+                transparent,
+                #b69a62,
+                transparent
+            );
+        }
+
+        /* =====================================
+           SECTION PILOTES
+        ===================================== */
+
+        .pilotes-section {
+            max-width: 1400px;
+            margin: 0 auto;
+
+            padding: 20px 8% 120px;
+        }
+
+        .pilotes-section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            border-bottom: 1px solid #292929;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        .pilotes-section-header h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 19px;
+            font-weight: 400;
+            color: #c5a66d;
+            letter-spacing: 2px;
+        }
+
+        .pilotes-count {
+            color: #666;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* =====================================
+           GRILLE
+        ===================================== */
+
+        .pilotes-grid {
+            display: grid;
+
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(260px, 1fr)
+            );
+
+            gap: 30px;
+        }
+
+        /* =====================================
+           CARTE PILOTE
+        ===================================== */
+
+        .pilote-card {
+            position: relative;
+            display: block;
+
+            text-decoration: none;
+            color: inherit;
+
+            background: #101113;
+            border: 1px solid #252525;
+
+            overflow: hidden;
+
+            transition:
+                transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+        }
+
+        .pilote-card:hover {
+            transform: translateY(-8px);
+
+            border-color: #9c804e;
+
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        /* IMAGE */
+
+        .pilote-image {
+            position: relative;
+            height: 390px;
+
+            overflow: hidden;
+            background: #151515;
+        }
+
+        .pilote-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+            object-position: center;
+
+            transition: transform 0.7s ease;
+        }
+
+        .pilote-card:hover .pilote-image img {
+            transform: scale(1.06);
+        }
+
+        .pilote-image::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background: linear-gradient(
+                to top,
+                rgba(10, 10, 10, 0.95),
+                rgba(10, 10, 10, 0.05) 65%,
+                transparent
+            );
+        }
+
+        /* NUMÉRO */
+
+        .pilote-number {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+
+            z-index: 2;
+
+            font-family: 'Cinzel', serif;
+            font-size: 13px;
+            letter-spacing: 2px;
+
+            color: #c5a66d;
+        }
+
+        /* TEXTE SUR IMAGE */
+
+        .pilote-image-info {
+            position: absolute;
+            bottom: 25px;
+            left: 25px;
+            right: 25px;
+
+            z-index: 2;
+        }
+
+        .pilote-team {
+            color: #c5a66d;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+        }
+
+        .pilote-name {
+            font-family: 'Cinzel', serif;
+            font-size: 27px;
+            font-weight: 400;
+
+            color: #f0e5cc;
+            line-height: 1.3;
+        }
+
+        /* BAS DE CARTE */
+
+        .pilote-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 20px 25px;
+
+            border-top: 1px solid #252525;
+        }
+
+        .pilote-card-footer span {
+            color: #777;
+            font-size: 12px;
+            letter-spacing: 1px;
+
+            transition: color 0.3s ease;
+        }
+
+        .pilote-card-footer .pilote-arrow {
+            color: #b69a62;
+            font-size: 20px;
+
+            transition:
+                transform 0.3s ease,
+                color 0.3s ease;
+        }
+
+        .pilote-card:hover .pilote-card-footer span {
+            color: #d4c09a;
+        }
+
+        .pilote-card:hover .pilote-arrow {
+            transform: translateX(5px);
+            color: #e4c98f;
+        }
+
+        /* =====================================
+           RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 700px) {
+
+            .pilotes-hero {
+                padding: 75px 6% 45px;
+            }
+
+            .pilotes-hero h1 {
+                letter-spacing: 4px;
+            }
+
+            .pilotes-section {
+                padding: 20px 6% 80px;
+            }
+
+            .pilote-image {
+                height: 350px;
+            }
+
+            .pilotes-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =====================================
+         BARRE DE NAVIGATION
+    ===================================== -->
+
+  <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-title">NEMOSYNE</span>
+            <span class="logo-subtitle">THE ARCHIVE OF KNOWLEDGE</span>
+        </a>
+
+       
+
+<nav class="nav-links">
+
+    <a href="index.html">Accueil</a>
+
+    <details class="explore-menu">
+
+        <summary>
+            Explorer
+            <span class="menu-arrow">⌄</span>
+        </summary>
+
+        <div class="mega-menu">
+
+            <div class="mega-menu-column">
+
+                <h3>Sport automobile</h3>
+
+                <a href="pilotes.html">Pilotes</a>
+                <a href="ecuries.html">Écuries</a>
+                <a href="circuits.html">Circuits</a>
+                <a href="grands-prix.html">Grands Prix</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Jeux vidéo</h3>
+
+                <a href="jeux.html">Jeux</a>
+                <a href="studios.html">Studios</a>
+                <a href="personnages.html">Personnages</a>
+                <a href="univers.html">Univers</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Créateurs</h3>
+
+                <a href="youtubeurs.html">YouTubeurs</a>
+                <a href="streamers.html">Streamers</a>
+                <a href="videastes.html">Vidéastes</a>
+
+            </div>
+
+            <div class="mega-menu-column">
+
+                <h3>Musique</h3>
+
+                <a href="artistes.html">Artistes</a>
+                <a href="albums.html">Albums</a>
+                <a href="festivals.html">Festivals</a>
+                <a href="genres.html">Genres musicaux</a>
+
+            </div>
+
+        </div>
+
+    </details>
+
+</nav>
+
+
+
+    </header>
+
+
+    <!-- =====================================
+         INTRODUCTION
+    ===================================== -->
+
+    <main>
+
+        <section class="pilotes-hero">
+
+            <p class="pilotes-subtitle">
+                SPORT AUTOMOBILE
+            </p>
+
+            <h1>PILOTES</h1>
+
+            <p class="pilotes-description">
+                Découvrez les pilotes qui ont marqué et continuent
+                de marquer l'histoire du sport automobile.
+                Portraits, parcours et palmarès au cœur
+                de l'archive Némosyne.
+            </p>
+
+            <div class="pilotes-line"></div>
+
+        </section>
+
+
+        <!-- =====================================
+             LISTE DES PILOTES
+        ===================================== -->
+
+        <section class="pilotes-section">
+
+            <div class="pilotes-section-header">
+
+                <h2>LES PILOTES</h2>
+
+                <span class="pilotes-count">
+                    01 PILOTE
+                </span>
+
+            </div>
+
+
+            <div class="pilotes-grid">
+
+
+                <!-- CHARLES LECLERC -->
+
+                <a href="Charles Leclerc.html"
+                   class="pilote-card">
+
+                    <div class="pilote-image">
+
+                        <span class="pilote-number">
+                            16
+                        </span>
+
+                        <img
+                            src="charles_leclerc.png"
+                            alt="Charles Leclerc en Formule 1"
+                        >
+
+                        <div class="pilote-image-info">
+
+                            <p class="pilote-team">
+                                Scuderia Ferrari
+                            </p>
+
+                            <h3 class="pilote-name">
+                                Charles<br>
+                                Leclerc
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="pilote-card-footer">
+
+                        <span>
+                            DÉCOUVRIR LE PILOTE
+                        </span>
+
+                        <span class="pilote-arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>
