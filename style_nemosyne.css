@@ -1308,3 +1308,17 @@ body {
     }
 
 }
+
+/* =========================================
+   GRILLE DES CARTES PILOTES
+========================================= */
+
+.pilotes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
